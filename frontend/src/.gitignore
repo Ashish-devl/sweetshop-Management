@@ -1,0 +1,17 @@
+# Global env files
+.env
+
+# Backend
+backend/.env
+backend/node_modules
+backend/dist
+
+# Frontend
+frontend/.env
+frontend/node_modules
+frontend/dist
+
+# Common
+node_modules
+dist
+.vercel
